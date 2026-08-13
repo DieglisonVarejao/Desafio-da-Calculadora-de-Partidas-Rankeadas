@@ -1,29 +1,29 @@
-let saldoJogador = getSaldoJogador(10, 2)
-let nivelJogador
+let saldoVitorias = getSaldoJogador(30, 2)
+let nivel
 
-if(saldoJogador < 10) {
-    nivelJogador = "Ferro"
+if(saldoVitorias < 10) {
+    nivel = "Ferro"
 
-} else if(saldoJogador >= 11 && saldoJogador <= 20) {
-    nivelJogador = "Bronze"
+} else if(saldoVitorias >= 11 && saldoVitorias <= 20) {
+    nivel = "Bronze"
 
-} else if(saldoJogador >= 21 && saldoJogador <= 50) {
-    nivelJogador = "Prata"
+} else if(saldoVitorias >= 21 && saldoVitorias <= 50) {
+    nivel = "Prata"
 
-} else if(saldoJogador >= 51 && saldoJogador <= 80) {
-    nivelJogador = "Ouro"
+} else if(saldoVitorias >= 51 && saldoVitorias <= 80) {
+    nivel = "Ouro"
 
-} else if(saldoJogador >= 81 && saldoJogador <= 90) {
-    nivelJogador = "Diamante"
+} else if(saldoVitorias >= 81 && saldoVitorias <= 90) {
+    nivel = "Diamante"
 
-} else if(saldoJogador >= 91 && saldoJogador <= 100) {
-    nivelJogador = "Lendário"
+} else if(saldoVitorias >= 91 && saldoVitorias <= 100) {
+    nivel = "Lendário"
 
-} else if(saldoJogador >= 101) {
-    nivelJogador = "Imortal"
+} else if(saldoVitorias >= 101) {
+    nivel = "Imortal"
 }
 
-console.log("O Herói tem um saldo de " + saldoJogador + " está no nível de " + nivelJogador)
+console.log("O Herói tem um saldo de " + saldoVitorias + " está no nível de " + nivel)
 
 function getSaldoJogador(vitorias, derrotas) {
     let resultadoSaldo = vitorias - derrotas
